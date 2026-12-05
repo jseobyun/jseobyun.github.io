@@ -6,17 +6,18 @@ Personal homepage of Jongseob Yun — built with [Hugo](https://gohugo.io/) + [P
 
 | Path | What |
 |---|---|
-| `content/about.md` | About (profile, education, publications, career) |
+| `content/_index.md` | Home (profile, education, experience) |
 | `content/projects/` | Project / professional posts |
-| `content/life/` | Daily life (cooking, etc.) |
+| `content/snapshots/` | Daily life (cooking, etc.) |
 | `content/essays/` | Essays |
+| `content/books/` | Book notes |
 | `static/images/`, `static/docs/` | Images and files, served at `/images/...`, `/docs/...` |
 | `assets/css/extended/custom.css` | Custom styles on top of PaperMod |
 
 ## Writing a post
 
 ```bash
-hugo new content life/my-recipe.md   # then edit; set draft: false to publish
+hugo new content snapshots/my-recipe.md   # then edit; set draft: false to publish
 ```
 
 ## Local preview
