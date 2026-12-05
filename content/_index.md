@@ -1,7 +1,7 @@
 ---
 title: Jongseob Yun
 name: Jongseob Yun
-role: Vision enthusiast · 3D humans & geometry
+role: Expanding my field of view
 photo: /images/profile.jpg
 bio: >-
   I build systems that understand people and scenes in 3D — reconstructing
