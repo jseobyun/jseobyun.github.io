@@ -20,7 +20,8 @@ params:
   env: production
   description: "Jongseob Yun — computer vision, 3D, and everyday notes"
   author: Jongseob Yun
-  defaultTheme: auto
+  defaultTheme: dark
+  disableThemeToggle: true
   ShowReadingTime: true
   ShowShareButtons: false
   ShowPostNavLinks: true
