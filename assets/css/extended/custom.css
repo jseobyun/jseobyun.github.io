@@ -1,8 +1,11 @@
 /* ---------- Layout: use more of the screen ---------- */
 :root {
   --main-width: 1000px;
-  --nav-width: 1100px;
+  --nav-width: 1280px;
 }
+
+/* Home spans wider than post pages */
+.main:has(> .home) { max-width: calc(1280px + var(--gap) * 2); }
 
 /* ---------- Home ---------- */
 .home { padding-top: 40px; }
@@ -63,7 +66,19 @@
 .hero-links .icon svg { width: 15px; height: 15px; }
 
 
-.timeline { margin-top: 64px; }
+.timelines {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 64px;
+  margin-top: 72px;
+}
+/* share row tracks so items in both columns line up */
+.timeline {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span var(--rows);
+  align-content: start;
+}
 .timeline h2 {
   font-size: 0.8rem;
   font-weight: 700;
@@ -76,8 +91,8 @@
 }
 .tl-item {
   display: grid;
-  grid-template-columns: 200px 1fr;
-  gap: 24px;
+  grid-template-columns: 150px 1fr;
+  gap: 20px;
   padding: 16px 0;
 }
 .tl-item + .tl-item { border-top: 1px dashed var(--border); }
@@ -92,6 +107,12 @@
 .tl-org a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .tl-title { margin-top: 2px; font-weight: 500; }
 .tl-desc { margin-top: 4px; font-size: 0.9rem; color: var(--secondary); line-height: 1.6; }
+
+@media (max-width: 1024px) {
+  .timelines { grid-template-columns: 1fr; }
+  .timeline { display: block; }
+  .timeline + .timeline { margin-top: 48px; }
+}
 
 @media (max-width: 760px) {
   .hero { flex-direction: column; text-align: center; gap: 20px; }
