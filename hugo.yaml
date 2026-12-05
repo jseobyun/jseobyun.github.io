@@ -1,5 +1,5 @@
 baseURL: https://jseobyun.github.io/
-languageCode: ko-kr
+locale: ko-kr
 title: Jongseob Yun
 theme: PaperMod
 
@@ -29,26 +29,6 @@ params:
   ShowToc: false
   hideFooter: false
 
-  # Home: a static landing card. No post feed on the front page —
-  # every section is reached by clicking its tab.
-  profileMode:
-    enabled: true
-    title: Jongseob Yun
-    subtitle: "Computer vision & graphics — 3D humans, faces, and geometry. Ph.D. candidate at KAIST VILAB."
-    imageUrl: /images/profile.jpg
-    imageWidth: 160
-    imageHeight: 160
-    imageTitle: profile
-    buttons:
-      - name: About
-        url: /about/
-      - name: Projects
-        url: /projects/
-      - name: Life
-        url: /life/
-      - name: Essays
-        url: /essays/
-
   socialIcons:
     - name: email
       url: mailto:jseob.y@naverlabs.com
@@ -61,10 +41,6 @@ params:
 
 menu:
   main:
-    - identifier: about
-      name: About
-      url: /about/
-      weight: 10
     - identifier: projects
       name: Projects
       url: /projects/
