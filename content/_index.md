@@ -1,18 +1,12 @@
 ---
 title: Jongseob Yun
 name: Jongseob Yun
-role: Computer Vision Researcher · 3D Humans & Geometry
+role: Vision enthusiast · 3D humans & geometry
 photo: /images/profile.jpg
 bio: >-
   I build systems that understand people and scenes in 3D — reconstructing
   faces and bodies, estimating human pose and shape, and recovering geometry
   from multi-view images. I'm currently a Ph.D. candidate at KAIST VILAB.
-interests:
-  - 3D Face Reconstruction
-  - Human Pose & Shape
-  - SfM / MVS
-  - Neural Rendering
-  - Camera Calibration
 links:
   - { icon: email, label: jseob.y@seadronix.com, url: "mailto:jseob.y@seadronix.com" }
   - { icon: linkedin, label: LinkedIn, url: "https://www.linkedin.com/in/%EC%A2%85%EC%84%AD-%EC%9C%A4-5b4193260/" }

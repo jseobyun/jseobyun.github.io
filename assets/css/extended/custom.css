@@ -54,24 +54,8 @@
 .hero-links .icon { display: inline-flex; }
 .hero-links .icon svg { width: 15px; height: 15px; }
 
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding: 0;
-  margin: 28px 0 0;
-  list-style: none;
-}
-.chips li {
-  padding: 4px 12px;
-  border-radius: 6px;
-  background: var(--code-bg);
-  color: var(--secondary);
-  font-size: 0.8rem;
-  font-weight: 500;
-}
 
-.timeline { margin-top: 56px; }
+.timeline { margin-top: 48px; }
 .timeline h2 {
   font-size: 0.8rem;
   font-weight: 700;
@@ -104,6 +88,5 @@
 @media (max-width: 640px) {
   .hero { flex-direction: column; text-align: center; gap: 20px; }
   .hero-links { justify-content: center; }
-  .chips { justify-content: center; }
   .tl-item { grid-template-columns: 1fr; gap: 4px; }
 }

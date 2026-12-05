@@ -17,12 +17,6 @@
     </div>
   </section>
 
-  {{- with $p.interests }}
-  <ul class="chips">
-    {{- range . }}<li>{{ . }}</li>{{ end }}
-  </ul>
-  {{- end }}
-
   {{- range slice (dict "id" "education" "title" "Education" "items" $p.education) (dict "id" "experience" "title" "Experience" "items" $p.experience) }}
   <section class="timeline" id="{{ .id }}">
     <h2>{{ .title }}</h2>
