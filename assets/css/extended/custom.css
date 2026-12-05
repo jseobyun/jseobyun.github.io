@@ -1,0 +1,42 @@
+/* About page: profile photo + image/text entries */
+.about-profile {
+  float: right;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 0 1em 1.5em;
+}
+
+.entry {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+  margin: 1.5rem 0;
+}
+.entry-media {
+  display: flex;
+  gap: 0.5rem;
+  flex: 0 0 340px;
+}
+.entry-media img {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin: 0;
+}
+.entry-body { flex: 1; }
+.entry-body p { margin: 0 0 0.4rem; }
+.entry-title {
+  font-weight: 700;
+  color: #0066cc;
+}
+.dark .entry-title { color: #6aa9ff; }
+
+@media (max-width: 720px) {
+  .about-profile { float: none; display: block; margin: 0 auto 1em; }
+  .entry { flex-direction: column; }
+  .entry-media { flex-basis: auto; width: 100%; }
+}

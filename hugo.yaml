@@ -1,0 +1,79 @@
+baseURL: https://jseobyun.github.io/
+languageCode: ko-kr
+title: Jongseob Yun
+theme: PaperMod
+
+enableRobotsTXT: true
+enableEmoji: true
+pagination:
+  pagerSize: 10
+
+outputs:
+  home: [HTML, RSS, JSON]
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true # allow raw HTML in markdown (image grids, etc.)
+
+params:
+  env: production
+  description: "Jongseob Yun — computer vision, 3D, and everyday notes"
+  author: Jongseob Yun
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: false
+  hideFooter: false
+
+  # Home: a static landing card. No post feed on the front page —
+  # every section is reached by clicking its tab.
+  profileMode:
+    enabled: true
+    title: Jongseob Yun
+    subtitle: "Computer vision & graphics — 3D humans, faces, and geometry. Ph.D. candidate at KAIST VILAB."
+    imageUrl: /images/profile.jpg
+    imageWidth: 160
+    imageHeight: 160
+    imageTitle: profile
+    buttons:
+      - name: About
+        url: /about/
+      - name: Projects
+        url: /projects/
+      - name: Life
+        url: /life/
+      - name: Essays
+        url: /essays/
+
+  socialIcons:
+    - name: email
+      url: mailto:jseob.y@naverlabs.com
+    - name: linkedin
+      url: https://www.linkedin.com/in/%EC%A2%85%EC%84%AD-%EC%9C%A4-5b4193260/
+    - name: github
+      url: https://github.com/jseobyun
+    - name: cv
+      url: /docs/Simple_short_CV___2023_01_01_.pdf
+
+menu:
+  main:
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 10
+    - identifier: projects
+      name: Projects
+      url: /projects/
+      weight: 20
+    - identifier: life
+      name: Life
+      url: /life/
+      weight: 30
+    - identifier: essays
+      name: Essays
+      url: /essays/
+      weight: 40
