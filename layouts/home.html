@@ -1,7 +1,42 @@
 {{- define "main" }}
-<article class="post-single home">
-  <div class="post-content">
-    {{ .Content }}
-  </div>
+{{- $p := .Params }}
+<article class="home">
+  <section class="hero">
+    <img class="hero-photo" src="{{ $p.photo | relURL }}" alt="{{ $p.name }}">
+    <div class="hero-text">
+      <h1 class="hero-name">{{ $p.name }}</h1>
+      <p class="hero-role">{{ $p.role }}</p>
+      <p class="hero-bio">{{ $p.bio }}</p>
+      <ul class="hero-links">
+        {{- range $p.links }}
+        <li><a href="{{ .url }}" target="_blank" rel="noopener">
+          <span class="icon">{{ partial "svg.html" (dict "name" .icon) }}</span>{{ .label }}
+        </a></li>
+        {{- end }}
+      </ul>
+    </div>
+  </section>
+
+  {{- with $p.interests }}
+  <ul class="chips">
+    {{- range . }}<li>{{ . }}</li>{{ end }}
+  </ul>
+  {{- end }}
+
+  {{- range slice (dict "id" "education" "title" "Education" "items" $p.education) (dict "id" "experience" "title" "Experience" "items" $p.experience) }}
+  <section class="timeline" id="{{ .id }}">
+    <h2>{{ .title }}</h2>
+    {{- range .items }}
+    <div class="tl-item">
+      <div class="tl-period">{{ .period }}</div>
+      <div class="tl-body">
+        <div class="tl-org">{{ with .url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .org }}{{ with .url }}</a>{{ end }}</div>
+        {{ with .title }}<div class="tl-title">{{ . }}</div>{{ end }}
+        {{ with .desc }}<div class="tl-desc">{{ . }}</div>{{ end }}
+      </div>
+    </div>
+    {{- end }}
+  </section>
+  {{- end }}
 </article>
 {{- end }}
