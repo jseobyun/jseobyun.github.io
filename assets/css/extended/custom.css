@@ -121,3 +121,37 @@
   .hero-links { justify-content: center; }
   .tl-item { grid-template-columns: 1fr; gap: 4px; }
 }
+
+/* ---------- KO | EN toggle ---------- */
+.logo .lang-toggle {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin: 0 0 0 14px;
+  padding: 2px;
+  height: auto;
+  line-height: 1;
+  align-self: center;
+  min-height: 0 !important;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+.logo .lang-toggle li { margin: 0; }
+.logo .lang-toggle a,
+.logo .lang-toggle span {
+  display: block;
+  margin: 0;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--secondary);
+}
+.logo .lang-toggle a:hover { color: var(--primary); }
+.logo .lang-toggle .active { background: var(--tertiary); color: var(--primary); }
+.logo .lang-toggle * { min-height: 0; }

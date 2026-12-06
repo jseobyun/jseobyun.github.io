@@ -14,6 +14,10 @@ Personal homepage of Jongseob Yun — built with [Hugo](https://gohugo.io/) + [P
 | `static/images/`, `static/docs/` | Images and files, served at `/images/...`, `/docs/...` |
 | `assets/css/extended/custom.css` | Custom styles on top of PaperMod |
 
+## Languages
+
+Korean is the default (`/`), English lives under `/en/`. Each page has a Korean file and an English translation next to it: `post.md` (ko) + `post.en.md` (en). The KO | EN toggle in the header jumps between them.
+
 ## Writing a post
 
 ```bash

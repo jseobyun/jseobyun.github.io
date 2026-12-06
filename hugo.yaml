@@ -1,5 +1,7 @@
 baseURL: https://jseobyun.github.io/
-locale: ko-kr
+defaultContentLanguage: ko
+defaultContentLanguageInSubdir: false
+hasCJKLanguage: true
 title: Jongseob Yun
 theme: PaperMod
 
@@ -31,25 +33,57 @@ params:
   hideFooter: false
 
 
-menu:
-  main:
-    - identifier: home
-      name: Home
-      url: /
-      weight: 10
-    - identifier: projects
-      name: Projects
-      url: /projects/
-      weight: 20
-    - identifier: snapshots
-      name: Snapshots
-      url: /snapshots/
-      weight: 30
-    - identifier: essays
-      name: Essays
-      url: /essays/
-      weight: 40
-    - identifier: books
-      name: Books
-      url: /books/
-      weight: 50
+
+languages:
+  ko:
+    label: 한국어
+    locale: ko-kr
+    weight: 1
+    menus:
+      main:
+        - identifier: home
+          name: Home
+          url: /
+          weight: 10
+        - identifier: projects
+          name: Projects
+          url: /projects/
+          weight: 20
+        - identifier: snapshots
+          name: Snapshots
+          url: /snapshots/
+          weight: 30
+        - identifier: essays
+          name: Essays
+          url: /essays/
+          weight: 40
+        - identifier: books
+          name: Books
+          url: /books/
+          weight: 50
+  en:
+    label: English
+    locale: en-us
+    weight: 2
+    menus:
+      main:
+        - identifier: home
+          name: Home
+          url: /
+          weight: 10
+        - identifier: projects
+          name: Projects
+          url: /projects/
+          weight: 20
+        - identifier: snapshots
+          name: Snapshots
+          url: /snapshots/
+          weight: 30
+        - identifier: essays
+          name: Essays
+          url: /essays/
+          weight: 40
+        - identifier: books
+          name: Books
+          url: /books/
+          weight: 50

@@ -1,4 +1,4 @@
 ---
 title: Projects
-description: "연구와 일 — 직접 만들고 실험한 것들의 기록"
+description: "일로, 그리고 호기심으로 풀어가는 것들"
 ---
