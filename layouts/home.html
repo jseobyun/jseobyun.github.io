@@ -1,5 +1,6 @@
 {{- define "main" }}
 {{- $p := .Params }}
+{{- $profile := hugo.Data.profile }}
 <article class="home">
   <section class="hero">
     <img class="hero-photo" src="{{ $p.photo | relURL }}" alt="{{ $p.name }}">
@@ -17,9 +18,9 @@
     </div>
   </section>
 
-  {{- $rows := add 1 (math.Max (len $p.education) (len $p.experience)) }}
+  {{- $rows := add 1 (math.Max (len $profile.education) (len $profile.experience)) }}
   <div class="timelines" style="--rows: {{ $rows }}">
-  {{- range slice (dict "id" "education" "title" "Education" "items" $p.education) (dict "id" "experience" "title" "Experience" "items" $p.experience) }}
+  {{- range slice (dict "id" "education" "title" "Education" "items" $profile.education) (dict "id" "experience" "title" "Experience" "items" $profile.experience) }}
   <section class="timeline" id="{{ .id }}">
     <h2>{{ .title }}</h2>
     {{- range .items }}
