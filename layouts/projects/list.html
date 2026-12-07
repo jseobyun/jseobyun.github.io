@@ -17,7 +17,7 @@
       {{- end }}
       <div class="project-body">
         <div class="project-year">{{ .year }}</div>
-        <h2 class="project-title">{{ .title }}</h2>
+        <h2 class="project-title">{{ .title }}{{ with .note }} <span class="project-note">({{ index . $lang | default .en }})</span>{{ end }}</h2>
         {{- with .subtitle }}<p class="project-subtitle">{{ . }}</p>{{ end }}
         <p class="project-desc">{{ index .summary $lang | default .summary.en }}</p>
         {{- with .tags }}

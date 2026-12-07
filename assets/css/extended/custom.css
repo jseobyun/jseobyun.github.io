@@ -180,6 +180,7 @@
 .project-thumb:hover img { transform: scale(1.02); }
 .project-year { font-size: 0.8rem; color: var(--secondary); font-variant-numeric: tabular-nums; }
 .project-title { margin: 2px 0 0; font-size: 1.4rem; font-weight: 700; }
+.project-note { font-size: 1rem; font-weight: 400; color: var(--secondary); }
 .project-subtitle { margin: 4px 0 0; color: var(--secondary); font-weight: 500; }
 .project-desc { margin: 12px 0 0; line-height: 1.7; }
 .project-tags {
