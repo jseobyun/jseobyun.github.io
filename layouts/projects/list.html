@@ -1,0 +1,32 @@
+{{- define "main" }}
+{{- $lang := site.Language.Lang }}
+<div class="projects-page">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
+  </header>
+
+  <div class="projects">
+    {{- range hugo.Data.projects }}
+    {{- $main := index .links 0 }}
+    <article class="project">
+      <a class="project-thumb" href="{{ $main.url }}" target="_blank" rel="noopener">
+        <img src="{{ .thumb | relURL }}" alt="{{ .title }}" width="720" height="480" loading="lazy">
+      </a>
+      <div class="project-body">
+        <div class="project-year">{{ .year }}</div>
+        <h2 class="project-title">{{ .title }}</h2>
+        {{- with .subtitle }}<p class="project-subtitle">{{ . }}</p>{{ end }}
+        <p class="project-desc">{{ index .summary $lang | default .summary.en }}</p>
+        {{- with .tags }}
+        <ul class="project-tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+        {{- end }}
+        <div class="project-links">
+          {{- range .links }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} ↗</a>{{ end }}
+        </div>
+      </div>
+    </article>
+    {{- end }}
+  </div>
+</div>
+{{- end }}

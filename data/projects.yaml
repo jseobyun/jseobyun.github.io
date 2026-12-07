@@ -1,0 +1,22 @@
+# Projects page: one card per project, newest first.
+# thumb: small image under static/images/projects/ (~720x480 WebP, < 50KB)
+# summary: ko / en text shown in each language mode
+
+- title: FaceLiftPlus
+  year: 2026
+  subtitle: Single-image 3D head reconstruction, now with meshes
+  thumb: /images/projects/facelift-plus.webp
+  summary:
+    ko: >-
+      얼굴 사진 한 장으로 3D Gaussian 헤드를 만드는 FaceLift(ICCV 2025)를 확장해, 메쉬까지
+      뽑아낼 수 있게 만든 실험입니다. 렌더러를 Gaussian Opacity Fields로 바꾸고 metric depth
+      지도 학습과 정규화, 더 강한 카메라 증강, K-Hairstyle 데이터를 더해 GS-LRM을 다시
+      학습했습니다.
+    en: >-
+      An experiment extending FaceLift (ICCV 2025), which turns a single face photo into a
+      3D Gaussian head, so that it can output meshes as well. I swapped in the Gaussian
+      Opacity Fields renderer, added metric depth supervision and regularization, stronger
+      camera augmentation, and K-Hairstyle data, then retrained the GS-LRM.
+  tags: [3D Face, Gaussian Splatting, Mesh Extraction]
+  links:
+    - { name: GitHub, url: "https://github.com/jseobyun/FaceLiftPlus" }
