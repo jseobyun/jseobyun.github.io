@@ -8,7 +8,7 @@
   note: { ko: 가명, en: pseudonym }
   year: 2026
   subtitle: Plausible hair strands, inside and out, in 15 minutes — under review
-  thumb: /images/projects/fast-hair.webp
+  thumb: /images/projects/fast-hair-crop.webp
   summary:
     ko: >-
       Gaussian을 이용해 15분 안에 머리카락의 겉모습부터 내부 구조까지, 그럴듯한(plausible)
@@ -40,7 +40,7 @@
 - title: SpherePHD
   year: 2020
   subtitle: "CNNs on 360° images with a spherical polyhedron — CVPR 2019 · TPAMI 2020"
-  thumb: /images/projects/spherephd-fig6.webp
+  thumb: /images/projects/spherephd-fig6-crop.webp
   summary:
     ko: >-
       360° 이미지를 equirectangular로 펼치면 극 쪽으로 갈수록 왜곡이 심해집니다. SpherePHD는
@@ -62,7 +62,7 @@
 - title: WarpHE4D
   year: 2025
   subtitle: "Dense 4D head map toward full head reconstruction — ICCV 2025"
-  thumb: /images/projects/warphe4d.webp
+  thumb: /images/projects/warphe4d-crop.webp
   summary:
     ko: >-
       3D 헤드 복원과 얼굴 correspondence 탐색을 하나의 프레임워크로 푼 연구입니다. DINOv2의
