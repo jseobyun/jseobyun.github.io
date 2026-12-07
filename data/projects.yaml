@@ -57,3 +57,23 @@
     - { name: CVPR 2019, url: "https://openaccess.thecvf.com/content_CVPR_2019/html/Lee_SpherePHD_Applying_CNNs_on_a_Spherical_PolyHeDron_Representation_of_360deg_CVPR_2019_paper.html" }
     - { name: TPAMI 2020, url: "https://doi.org/10.1109/TPAMI.2020.2997045" }
     - { name: Code, url: "https://github.com/KAIST-vilab/SpherePHD_public" }
+
+- title: WarpHE4D
+  year: 2025
+  subtitle: "Dense 4D head map toward full head reconstruction — ICCV 2025"
+  thumb: /images/projects/warphe4d.webp
+  summary:
+    ko: >-
+      3D 헤드 복원과 얼굴 correspondence 탐색을 하나의 프레임워크로 푼 연구입니다. DINOv2의
+      self-supervised 표현을 활용해 픽셀마다 고정된 UV 텍스처 맵 위의 좌표와 코 중심 depth를
+      함께 예측하는, 픽셀당 4D 벡터를 직접 회귀합니다. 3DMM 같은 템플릿 피팅 없이도 헤드 형상
+      정확도를 높였고, 특히 90도 이상 돌아간 얼굴처럼 큰 포즈·시점 변화에서도 강건합니다.
+    en: >-
+      A unified framework for 3D head reconstruction and facial correspondence search. Building
+      on self-supervised DINOv2 features, it directly regresses a 4D vector per pixel: a
+      coordinate on a fixed UV texture map plus a nose-centered depth. With no template fitting
+      such as a 3DMM, it improves head geometry accuracy and stays robust under large pose and
+      viewpoint changes, even when the head is turned beyond 90 degrees.
+  tags: [3D Head, Dense Correspondence, UV Mapping]
+  links:
+    - { name: ICCV 2025, url: "https://openaccess.thecvf.com/content/ICCV2025/html/Yun_WarpHE4D_Dense_4D_Head_Map_toward_Full_Head_Reconstruction_ICCV_2025_paper.html" }
