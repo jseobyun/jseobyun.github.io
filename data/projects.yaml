@@ -40,7 +40,7 @@
 - title: SpherePHD
   year: 2020
   subtitle: "CNNs on 360° images with a spherical polyhedron — CVPR 2019 · TPAMI 2020"
-  thumb: /images/projects/spherephd-fig6-crop.webp
+  thumb: /images/projects/spherephd-fig6-full.webp
   summary:
     ko: >-
       360° 이미지를 equirectangular로 펼치면 극 쪽으로 갈수록 왜곡이 심해집니다. SpherePHD는
