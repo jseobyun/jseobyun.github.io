@@ -8,11 +8,13 @@
 
   <div class="projects">
     {{- range sort hugo.Data.projects "year" "desc" }}
-    {{- $main := index .links 0 }}
+    {{- $img := printf `<img src="%s" alt="%s" width="720" height="480" loading="lazy">` (.thumb | relURL) .title | safeHTML }}
     <article class="project">
-      <a class="project-thumb" href="{{ $main.url }}" target="_blank" rel="noopener">
-        <img src="{{ .thumb | relURL }}" alt="{{ .title }}" width="720" height="480" loading="lazy">
-      </a>
+      {{- with .links }}
+      <a class="project-thumb" href="{{ (index . 0).url }}" target="_blank" rel="noopener">{{ $img }}</a>
+      {{- else }}
+      <div class="project-thumb">{{ $img }}</div>
+      {{- end }}
       <div class="project-body">
         <div class="project-year">{{ .year }}</div>
         <h2 class="project-title">{{ .title }}</h2>
@@ -21,9 +23,11 @@
         {{- with .tags }}
         <ul class="project-tags">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
         {{- end }}
+        {{- with .links }}
         <div class="project-links">
-          {{- range .links }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} ↗</a>{{ end }}
+          {{- range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }} ↗</a>{{ end }}
         </div>
+        {{- end }}
       </div>
     </article>
     {{- end }}

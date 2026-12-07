@@ -1,6 +1,21 @@
 # Projects page: one card per project, sorted by year (newest first) at render time.
 # thumb: small image under static/images/projects/ (~720x480 WebP, < 50KB)
 # summary: ko / en text shown in each language mode
+# links: optional (omit for anonymous / under-review work)
+
+- title: Fast Hair Reconstruction
+  year: 2026
+  subtitle: Plausible hair strands, inside and out, in 15 minutes — under review
+  thumb: /images/projects/fast-hair.webp
+  summary:
+    ko: >-
+      Gaussian을 이용해 15분 안에 머리카락의 겉모습부터 내부 구조까지, 그럴듯한(plausible)
+      hair strand를 복원하는 연구입니다. 현재 논문 심사 중이라 익명성을 위해 가명으로 적었습니다.
+    en: >-
+      A method that uses Gaussians to reconstruct plausible hair strands, from the visible
+      surface down to the inner structure, in under 15 minutes. The paper is under review, so
+      it appears here under a placeholder name for anonymity.
+  tags: [Hair Reconstruction, Gaussian Splatting, Strands]
 
 - title: FaceLiftPlus
   year: 2026
@@ -24,7 +39,7 @@
 - title: SpherePHD
   year: 2020
   subtitle: "CNNs on 360° images with a spherical polyhedron — CVPR 2019 · TPAMI 2020"
-  thumb: /images/projects/spherephd.webp
+  thumb: /images/projects/spherephd-fig6.webp
   summary:
     ko: >-
       360° 이미지를 equirectangular로 펼치면 극 쪽으로 갈수록 왜곡이 심해집니다. SpherePHD는
@@ -42,4 +57,3 @@
     - { name: CVPR 2019, url: "https://openaccess.thecvf.com/content_CVPR_2019/html/Lee_SpherePHD_Applying_CNNs_on_a_Spherical_PolyHeDron_Representation_of_360deg_CVPR_2019_paper.html" }
     - { name: TPAMI 2020, url: "https://doi.org/10.1109/TPAMI.2020.2997045" }
     - { name: Code, url: "https://github.com/KAIST-vilab/SpherePHD_public" }
-    - { name: Video, url: "https://www.youtube.com/watch?v=y9YkOOTf8LQ" }
