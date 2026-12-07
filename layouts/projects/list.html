@@ -7,7 +7,7 @@
   </header>
 
   <div class="projects">
-    {{- range hugo.Data.projects }}
+    {{- range sort hugo.Data.projects "year" "desc" }}
     {{- $main := index .links 0 }}
     <article class="project">
       <a class="project-thumb" href="{{ $main.url }}" target="_blank" rel="noopener">

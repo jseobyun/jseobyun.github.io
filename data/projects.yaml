@@ -1,4 +1,4 @@
-# Projects page: one card per project, newest first.
+# Projects page: one card per project, sorted by year (newest first) at render time.
 # thumb: small image under static/images/projects/ (~720x480 WebP, < 50KB)
 # summary: ko / en text shown in each language mode
 
@@ -20,3 +20,26 @@
   tags: [3D Face, Gaussian Splatting, Mesh Extraction]
   links:
     - { name: GitHub, url: "https://github.com/jseobyun/FaceLiftPlus" }
+
+- title: SpherePHD
+  year: 2020
+  subtitle: "CNNs on 360° images with a spherical polyhedron — CVPR 2019 · TPAMI 2020"
+  thumb: /images/projects/spherephd.webp
+  summary:
+    ko: >-
+      360° 이미지를 equirectangular로 펼치면 극 쪽으로 갈수록 왜곡이 심해집니다. SpherePHD는
+      구를 정이십면체 기반의 삼각형 면으로 나눈 spherical polyhedron 표현을 쓰고, 그 위에서
+      동작하는 convolution과 pooling을 정의해 왜곡과 경계 문제 없이 CNN을 적용합니다.
+      분류, 객체 검출, semantic segmentation에서 검증했고, CVPR 2019 발표 후 TPAMI로 확장했습니다.
+    en: >-
+      Unrolling a 360° image into an equirectangular map distorts it badly toward the poles.
+      SpherePHD instead represents the sphere as an icosahedron-based spherical polyhedron of
+      triangular faces and defines convolution and pooling directly on it, so CNNs run without
+      distortion or seams. Validated on classification, object detection, and semantic
+      segmentation; presented at CVPR 2019 and extended in TPAMI.
+  tags: [360° Vision, Spherical CNN, Omnidirectional Images]
+  links:
+    - { name: CVPR 2019, url: "https://openaccess.thecvf.com/content_CVPR_2019/html/Lee_SpherePHD_Applying_CNNs_on_a_Spherical_PolyHeDron_Representation_of_360deg_CVPR_2019_paper.html" }
+    - { name: TPAMI 2020, url: "https://doi.org/10.1109/TPAMI.2020.2997045" }
+    - { name: Code, url: "https://github.com/KAIST-vilab/SpherePHD_public" }
+    - { name: Video, url: "https://www.youtube.com/watch?v=y9YkOOTf8LQ" }
